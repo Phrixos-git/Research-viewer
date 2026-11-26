@@ -1,4 +1,5 @@
 .local/
+.claude/
 __pycache__/
 *.pyc
 .venv/
